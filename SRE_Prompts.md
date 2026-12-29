@@ -1,6 +1,5 @@
 # DevOps Center — Rebuild Prompts
 
-Built from the current code in `/Users/roshan.thirukumaran/Documents/yubi-devops-center` on `feat/temporal-mena-instance`, 2026-12-29.
 
 ## Choices baked into this guide
 - **Scope:** all 10 subsystems, in order.
