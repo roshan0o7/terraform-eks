@@ -1,4 +1,4 @@
-# DevOps Center — Rebuild Prompts
+# sre platforms Center — Rebuild Prompts
 
 
 ## Choices baked into this guide
